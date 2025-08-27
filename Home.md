@@ -1,0 +1,77 @@
+# <img width="64" height="64" alt="VDT" src="https://github.com/user-attachments/assets/65090833-0ba9-41f2-b7b8-3d79ce2b9723" /> VD_Toggler wiki ![GitHub 版本](https://img.shields.io/github/v/release/DaHedan/VD_Toggler) ![许可证](https://img.shields.io/github/license/DaHedan/VD_Toggler) ![Python](https://img.shields.io/badge/Language-Python-blue.svg)   
+VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，支持 Windows 10/11 系统。它是基于 Windows 虚拟桌面制作的 UI 包装。无需依赖键盘，通过触屏或鼠标操作即可轻松使用虚拟桌面（如切换、添加、关闭桌面等），提升触屏设备上的多桌面操作效率。
+
+此工具采用 Python 3.10 编写，发行版使用 PyInstaller==6.13.0 打包。本项目采用 MIT 许可证，详情参见 [LICENSE 文件](https://github.com/DaHedan/VD_Toggler/blob/main/LICENSE)。
+
+* 此工具仅供非商业使用，用户需自行承担使用过程中的风险（如程序异常、设备问题等），作者不对任何直接或间接损失负责。
+* 此工具仅在用户本地存储配置数据，不会收集、上传任何用户信息。
+* 若需二次分发或商用，需提前联系作者获得授权。
+***
+
+## 安装指南 ![支持系统](https://img.shields.io/badge/OS-Windows_10/11-green??logo=windows)
+1. 获取安装包：  
+* 64 位系统：
+  * 压缩包：[VD_Toggler_2.1.1_x64.zip](https://github.com/DaHedan/VD_Toggler/releases/download/v2.1.1/VD_Toggler_2.1.1_x64.zip)
+  * 安装包：[VD_Toggler_2.1.1_x64_set_up.exe](https://github.com/DaHedan/VD_Toggler/releases/download/v2.1.1/VD_Toggler_2.1.1_x64_set_up.exe)
+* 32 位系统：
+  * 压缩包：[VD_Toggler_2.1.1_x86.zip](https://github.com/DaHedan/VD_Toggler/releases/download/v2.1.1/VD_Toggler_2.1.1_x86.zip)
+  * 安装包：[VD_Toggler_2.1.1_x86_set_up.exe](https://github.com/DaHedan/VD_Toggler/releases/download/v2.1.1/VD_Toggler_2.1.1_x86_set_up.exe)
+* 其他版本：
+  * [VD_Toggler v2.0.0](https://github.com/DaHedan/VD_Toggler/releases/tag/v2.0.0)
+2. 安装步骤：
+* 若使用安装包（.exe）：双击运行安装程序，按提示点击。
+  * 第一页：点击“**下一步**”。
+  * 第二页：点击“**浏览...**”按钮，在弹出的窗口中选择好安装位置，点击“**确定**”；可选择是否**创建桌面快捷方式**和是否**安装完成后运行 VD_Toggler**；点击“**安装**”。
+  * 第三页：等待进度条完成安装。
+  * 第四页：点击“**完成按钮**”按钮即可完成安装。
+* 若使用压缩包（.zip）：解压到任意目录，直接运行文件夹中的主程序 **VD_Toggler.exe** 即可。
+
+## 使用方法
+### 主程序（VD_Toggler）
+1. 运行主程序后，屏幕会显示两个半透明图标（**<** 和 **>**）：点击 **<** 或 **>** 按钮：切换虚拟桌面（_等效于 Win + Ctrl + ←/→_）。
+2. 右击 / 长按 **<** 或 **>** 按钮：展开隐藏功能面板（_点击 **<**/**>** 可收起面板_）：
+
+| 选项 | 功能描述 | 等效快捷键 |
+| :--- | :--- | :--- |
+| 退出 | 关闭 VD_Toggler 工具 | - |
+| 隐藏 | 将按钮收起到屏幕左 / 右侧的半圆形悬浮球（点击悬浮球可恢复） | - |
+| 关闭桌面 | 关闭当前虚拟桌面 | Win + Ctrl + F4 |
+| 添加桌面 | 新建一个虚拟桌面 | Win + Ctrl + D |
+| 查看全部 | 显示所有桌面及应用缩略图 | Win + Tab |
+| 设置 | 打开配置工具（VDT_cfg），对工具进行自定义设置 | - |
+### 配置工具（VDT_cfg）
+用于对工具进行自定义设置，支持以下设置：
+1. 按钮布局调整：
+  * 拖动桌面上的按钮图标至任意位置，保存后生效。
+2. 主界面的功能设置：
+
+| 配置项 | 说明 |
+| :--: | :-- |
+| 模式选择 | 选择**左侧**或**右侧**的两套按钮布局 |
+| 瞬匿模式 | 执行一次切换桌面后，**<**/**>** 按钮是否立即消失（_支持 **隐藏 **或 **退出** 两种消失方式_） |
+| 自动静音 | 切换桌面时是否自动静音 |
+| 按钮大小 | 调整主程序 UI 按钮的大小（数值为默认值的倍数） |
+| 隐藏移速 | 按钮隐藏时移动到屏幕边缘的动画速度（数值为默认值的倍数） |
+| 附加快捷键 | 切换桌面时模拟触发键盘快捷键（最多添加 4 个，执行时从左到右开始按下） |
+* 主界面底部按钮：
+  * 确定：保存当前配置并生效。
+  * 取消：放弃当前修改，保留原有配置。
+  * 复原：恢复所有配置为默认值。。
+
+## 文件结构说明
+项目目录包含以下关键文件 / 文件夹：  
+* data/data.csv：存储主程序的配置信息，及VDT_cfg程序修改的文件。
+* img/：存放工具调用的图片资源。
+* VD_Toggler_2.1.1.py：主程序源代码。
+* VDT_cfg_2.1.1.py：配置工具源代码。
+
+## 依赖库说明
+项目基于 Python 开发，依赖以下标准库和第三方库：  
+* 标准库：os、sys、tkinter、subprocess、shutil
+* 第三方库：
+  * PyAutoGUI==0.9.54（模拟键盘鼠标操作）
+  * ctypes（系统交互）
+  * Pillow==10.1.0（图片处理）
+  * pyvda==0.5.0（虚拟桌面管理）
+  * pycaw==20240210（音频控制）
+  * comtypes==1.4.11（Windows 组件交互）
