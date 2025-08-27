@@ -85,4 +85,4 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
   A：安装包安装时不会修改注册表，所以“控制面板→程序和功能”列表中没有此程序，直接删除安装目录即可（配置文件data.csv会随目录删除）。
 
 3. **Q：发现Bug或有其他问题？**  
-  A：欢迎提交 [GitHub Issue](https://github.com/DaHedan/VD_Toggler/issues)，作者看到后会尽快修改。
+  A：欢迎提交 [GitHub Issue](https://github.com/DaHedan/VD_Toggler/issues) 或 [Gitee Issue](https://gitee.com/DaHedan/VD_Toggler/issues)，作者看到后会尽快修改。
