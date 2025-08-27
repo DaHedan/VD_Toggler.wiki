@@ -8,7 +8,7 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
 * 若需二次分发或商用，需提前联系作者获得授权。
 ***
 
-## 📦安装指南 ![支持系统](https://img.shields.io/badge/OS-Windows_10/11-blue??logo=windows)
+## 📦 安装指南 ![支持系统](https://img.shields.io/badge/OS-Windows_10/11-blue??logo=windows)
 **1. 获取安装包：**  
 * 64 位系统：
   * 压缩包：[VD_Toggler_2.1.1_x64.zip](https://github.com/DaHedan/VD_Toggler/releases/download/v2.1.1/VD_Toggler_2.1.1_x64.zip)
@@ -27,10 +27,7 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
   * 第四页：点击“**完成按钮**”按钮即可完成安装。
 * 若使用压缩包（.zip）：解压到任意目录，直接运行文件夹中的主程序 **VD_Toggler.exe** 即可。
 
-**3. 卸载方式：**  
-* 安装包安装时不会修改注册表，所以“控制面板→程序和功能”列表中没有此程序，直接删除安装目录即可（配置文件data.csv会随目录删除）。
-
-## 🖥️使用方法
+## 🖥️ 使用方法
 ### 主程序（VD_Toggler）
 1. 运行主程序后，屏幕会显示两个半透明图标（**<** 和 **>**）：点击 **<** 或 **>** 按钮：切换虚拟桌面（_等效于 Win + Ctrl + ←/→_）。
 2. 右击 / 长按 **<** 或 **>** 按钮：展开隐藏功能面板（_点击 **<**/**>** 可收起面板_）：
@@ -62,14 +59,14 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
   * 取消：放弃当前修改，保留原有配置。
   * 复原：恢复所有配置为默认值。。
 
-## 🗂️文件结构说明
+## 🗂️ 文件结构说明
 项目目录包含以下关键文件 / 文件夹：  
 * data/data.csv：存储主程序的配置信息，及VDT_cfg程序修改的文件。
 * img/：存放工具调用的图片资源。
 * VD_Toggler_2.1.1.py：主程序源代码。
 * VDT_cfg_2.1.1.py：配置工具源代码。
 
-## 📚依赖库说明
+## 📚 依赖库说明
 项目基于 Python 开发，依赖以下标准库和第三方库：  
 * 标准库：os、sys、tkinter、subprocess、shutil
 * 第三方库：
@@ -79,3 +76,13 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
   * pyvda==0.5.0（虚拟桌面管理）
   * pycaw==20240210（音频控制）
   * comtypes==1.4.11（Windows 组件交互）
+
+# 📌 常见问题（FAQ）
+1. **Q：支持 Windows 7 或更早版本系统吗？**  
+  A：不支持，工具仅适配 Windows 10/11 的虚拟桌面 API。
+
+2. **Q：如何完全卸载工具？**  
+  A：安装包安装时不会修改注册表，所以“控制面板→程序和功能”列表中没有此程序，直接删除安装目录即可（配置文件data.csv会随目录删除）。
+
+3. **Q：发现Bug或有其他问题？**  
+  A：欢迎提交 [GitHub Issue](https://github.com/DaHedan/VD_Toggler/issues)，作者看到后会尽快修改。
