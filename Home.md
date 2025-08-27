@@ -17,7 +17,7 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
   * 压缩包：[VD_Toggler_2.1.1_x86.zip](https://github.com/DaHedan/VD_Toggler/releases/download/v2.1.1/VD_Toggler_2.1.1_x86.zip)
   * 安装包：[VD_Toggler_2.1.1_x86_set_up.exe](https://github.com/DaHedan/VD_Toggler/releases/download/v2.1.1/VD_Toggler_2.1.1_x86_set_up.exe)
 * 其他版本：
-  * [VD_Toggler v2.0.0](https://github.com/DaHedan/VD_Toggler/releases/tag/v2.0.0)
+  * [VD_Toggler v2.0.0](https://github.com/DaHedan/VD_Toggler/releases/tag/v2.0.0)  
 **2. 安装步骤：**
 * 若使用安装包（.exe）：双击运行安装程序，按提示点击。
   * 第一页：点击“**下一步**”。
@@ -25,7 +25,7 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
   * 第三页：等待进度条完成安装。
   * 第四页：点击“**完成按钮**”按钮即可完成安装。
 * 若使用压缩包（.zip）：解压到任意目录，直接运行文件夹中的主程序 **VD_Toggler.exe** 即可。
-**3. 卸载方式：**
+**3. 卸载方式：**  
 * 安装包安装时不会修改注册表，所以“控制面板→程序和功能”列表中没有此程序，直接删除安装目录即可（配置文件data.csv会随目录删除）。
 
 ## 使用方法
