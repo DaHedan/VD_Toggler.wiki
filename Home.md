@@ -99,7 +99,7 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
   * pycaw==20240210（音频控制）
   * comtypes==1.4.11（Windows 组件交互）
 
-# 📌 常见问题（FAQ）
+## 📌 常见问题（FAQ）
 1. **Q：支持 Windows 7 或更早版本系统吗？**  
   A：不支持，工具仅适配 Windows 10/11 的虚拟桌面 API。
 
