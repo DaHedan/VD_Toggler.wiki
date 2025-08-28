@@ -61,7 +61,8 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
 
 ## 🗂️ 文件结构说明
 项目目录包含以下关键文件 / 文件夹：  
-* data/data.csv：存储主程序的配置信息，及VDT_cfg程序修改的文件。
+* data/data.csv：存储主程序的配置信息，即VDT_cfg程序修改的文件。
+* else/：存放data.csv的备份文件以供VDT_cfg的复原功能使用。
 * img/：存放工具调用的图片资源。
 * VD_Toggler_2.1.1.py：主程序源代码。
 * VDT_cfg_2.1.1.py：配置工具源代码。
