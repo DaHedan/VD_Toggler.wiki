@@ -1,4 +1,4 @@
-# <img width="64" height="64" alt="VDT" src="https://github.com/user-attachments/assets/65090833-0ba9-41f2-b7b8-3d79ce2b9723" /> VD_Toggler wiki ![GitHub 版本](https://img.shields.io/github/v/release/DaHedan/VD_Toggler) ![许可证](https://img.shields.io/github/license/DaHedan/VD_Toggler) ![Python](https://img.shields.io/badge/Language-Python-orange.svg)   
+# <img width="64" height="64" alt="VDT" src="https://github.com/user-attachments/assets/65090833-0ba9-41f2-b7b8-3d79ce2b9723" /> VD_Toggler v2.1.1 wiki ![GitHub 版本](https://img.shields.io/github/v/release/DaHedan/VD_Toggler) ![许可证](https://img.shields.io/github/license/DaHedan/VD_Toggler) ![Python](https://img.shields.io/badge/Language-Python-orange.svg)   
 VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，支持 Windows 10/11 系统。它是基于 Windows 虚拟桌面制作的 UI 包装。无需依赖键盘，通过触屏或鼠标操作即可轻松使用虚拟桌面（如切换、添加、关闭桌面等），提升触屏设备上的多桌面操作效率。
 
 此工具采用 Python 3.10 编写，发行版使用 PyInstaller==6.13.0 打包。本项目采用 MIT 许可证，详情参见 [LICENSE 文件](https://github.com/DaHedan/VD_Toggler/blob/main/LICENSE)。
@@ -66,6 +66,27 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
 * img/：存放工具调用的图片资源。
 * VD_Toggler_2.1.1.py：主程序源代码。
 * VDT_cfg_2.1.1.py：配置工具源代码。
+
+## 📄 数据文件data.csv说明（2-13行UI窗口的位置数据为关于屏幕的比例）
+|行数|第1列|第2列|第3列|第4列|
+|:--:|:---|:---|:---|:---|
+|1|1为右侧按钮布局，2为左侧按钮布局|_未启用该数据的功能_|
+|2|**WIN_HEIGHT_1**|右侧主按钮及悬浮球的垂直位置|左侧主按钮及悬浮球的垂直位置|
+|3|**win1_x**|右侧win1（<）窗口的水平位置|左侧win1（<）窗口的水平位置|
+|4|**win2_x**|右侧win2（>）窗口的水平位置|左侧win2（>）窗口的水平位置|
+|5|**win3_x**|_未启用该数据的功能_|_未启用该数据的功能_|
+|6|**col_x**|右侧按钮组（win4-win9）的水平位置|左侧按钮组（win4-win9）的水平位置|
+|7|**h_y**|右侧win4（隐藏）的垂直位置|左侧win4（隐藏）的垂直位置|
+|8|**c_y**|右侧win5（退出）的垂直位置|左侧win5（退出）的垂直位置|
+|9|**a_y**|右侧win6（添加桌面）的垂直位置|左侧win6（添加桌面）的垂直位置|
+|10|**x_y**|右侧win7（关闭桌面）的垂直位置|左侧win7（关闭桌面）的垂直位置|
+|11|**w_y**|右侧win8（查看全部）的垂直位置|左侧win8（查看全部）的垂直位置|
+|12|**s_y**|右侧win9（设置）的垂直位置|左侧win9（设置）的垂直位置|
+|13|**y_y**|_已弃用该数据的功能_|_已弃用该数据的功能_|
+|14|瞬匿模式，0为关闭，1为开启|瞬匿方式，1为隐藏，2为退出|
+|15|UI按钮大小在基础上的缩放倍数|隐藏时主按钮动画速度在基础上的倍数|
+|16|自动静音模式，0为关闭，1为开启|
+|17|快捷键1|快捷键2|快捷键3|快捷键4|
 
 ## 📚 依赖库说明
 项目基于 Python 开发，依赖以下标准库和第三方库：  
