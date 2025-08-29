@@ -59,6 +59,10 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
   * 取消：放弃当前修改，保留原有配置。
   * 复原：恢复所有配置为默认值。。
 
+## 📺 演示视频
+[<img width="810" height="540" alt="视频" src="https://github.com/user-attachments/assets/24542be8-d83d-4bfb-adb1-34e272cf3b0c" />
+](https://www.bilibili.com/video/BV1W1hXzHEX1/)
+
 ## 🗂️ 文件结构说明
 项目目录包含以下关键文件 / 文件夹：  
 * data/data.csv：存储主程序的配置信息，即VDT_cfg程序修改的文件。
