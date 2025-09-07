@@ -11,11 +11,11 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
 ## 📦 安装指南 ![支持系统](https://img.shields.io/badge/OS-Windows_10/11-blue??logo=windows)
 **1. 获取安装包：**  
 * 64 位系统：
-  * 压缩包：[VD_Toggler_2.1.1_x64.zip](https://github.com/DaHedan/VD_Toggler/releases/download/v2.1.1/VD_Toggler_2.1.1_x64.zip)
-  * 安装包：[VD_Toggler_2.1.1_x64_set_up.exe](https://github.com/DaHedan/VD_Toggler/releases/download/v2.1.1/VD_Toggler_2.1.1_x64_set_up.exe)
+  * 压缩包（解压后直接使用）：[VD_Toggler_2.1.1_x64.zip](https://github.com/DaHedan/VD_Toggler/releases/download/v2.1.1/VD_Toggler_2.1.1_x64.zip)
+  * 安装包（安装后使用）：[VD_Toggler_2.1.1_x64_set_up.exe](https://github.com/DaHedan/VD_Toggler/releases/download/v2.1.1/VD_Toggler_2.1.1_x64_set_up.exe)
 * 32 位系统：
-  * 压缩包：[VD_Toggler_2.1.1_x86.zip](https://github.com/DaHedan/VD_Toggler/releases/download/v2.1.1/VD_Toggler_2.1.1_x86.zip)
-  * 安装包：[VD_Toggler_2.1.1_x86_set_up.exe](https://github.com/DaHedan/VD_Toggler/releases/download/v2.1.1/VD_Toggler_2.1.1_x86_set_up.exe)
+  * 压缩包（解压后直接使用）：[VD_Toggler_2.1.1_x86.zip](https://github.com/DaHedan/VD_Toggler/releases/download/v2.1.1/VD_Toggler_2.1.1_x86.zip)
+  * 安装包（安装后使用）：[VD_Toggler_2.1.1_x86_set_up.exe](https://github.com/DaHedan/VD_Toggler/releases/download/v2.1.1/VD_Toggler_2.1.1_x86_set_up.exe)
 * 其他版本：
   * [VD_Toggler v2.0.0](https://github.com/DaHedan/VD_Toggler/releases/tag/v2.0.0)
 
@@ -110,7 +110,7 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
 2. **Q：如何完全卸载工具？**  
   A：安装包安装时不会修改注册表，所以“控制面板→程序和功能”列表中没有此程序，直接删除安装目录即可（配置文件data.csv会随目录删除）。
 
-3. **Q：为什么下载的文件报读了？**  
+3. **Q：为什么下载的文件报毒了？**  
   A：软件使用 PyInstaller 打包，由于技术原因，可能会被一些杀毒软件误报为病毒。如果您从本官方仓库下载，可以放心使用。
 
 4. **Q：发现Bug或有其他问题？**  
