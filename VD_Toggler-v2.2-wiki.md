@@ -1,4 +1,4 @@
-# <img width="64" height="64" alt="VDT" src="https://github.com/user-attachments/assets/65090833-0ba9-41f2-b7b8-3d79ce2b9723" /> VD_Toggler v2.2 wiki ![GitHub 版本](https://img.shields.io/badge/release-v2.2.0_alpha-red??logo=release) ![许可证](https://img.shields.io/github/license/DaHedan/VD_Toggler) ![Python](https://img.shields.io/badge/Language-Python-orange.svg)   
+# <img width="64" height="64" alt="VDT" src="https://github.com/user-attachments/assets/65090833-0ba9-41f2-b7b8-3d79ce2b9723" /> VD_Toggler v2.2 wiki ![GitHub 版本](https://img.shields.io/badge/release-v2.2.0_beta-green??logo=release) ![许可证](https://img.shields.io/github/license/DaHedan/VD_Toggler) ![Python](https://img.shields.io/badge/Language-Python-orange.svg)   
 VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，支持 Windows 10/11 系统。它是基于 Windows 虚拟桌面制作的 UI 包装。无需依赖键盘，通过触屏或鼠标操作即可轻松使用虚拟桌面（如切换、添加、关闭桌面等），提升触屏设备上的多桌面操作效率。
 
 此工具采用 Python 3.10 编写，发行版使用 Nuitka==2.7.14 打包。本项目采用 MIT 许可证，详情参见 [LICENSE 文件](https://github.com/DaHedan/VD_Toggler/blob/main/LICENSE)。
@@ -11,14 +11,16 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
 ## 📦 安装指南 ![支持系统](https://img.shields.io/badge/OS-Windows_10/11-blue??logo=windows)
 **1. 获取安装包：***（v2.2.0版本目前处于测试状态）*  
 * 64 位系统：
-  * 压缩包（解压后直接使用）：[VD_Toggler_2.2.0-alpha.2_x64.zip](https://github.com/DaHedan/VD_Toggler/releases/download/v2.2.0-alpha/VD_Toggler_2.2.0-alpha.2_x64.zip)
-  * 安装包（安装后使用）：[VD_Toggler_2.2.0-alpha.2_x64_set_up.exe](https://github.com/DaHedan/VD_Toggler/releases/download/v2.2.0-alpha/VD_Toggler_2.2.0-alpha.2_x64_set_up.exe)
+  * 压缩包（解压后直接使用）：[VD_Toggler_2.2.0-beta_x64.zip](https://github.com/DaHedan/VD_Toggler/releases/download/v2.2.0-beta/VD_Toggler_2.2.0-beta_x64.zip)
+  * 安装包（安装后使用）：[VD_Toggler_2.2.0-beta_x64_set_up.exe](https://github.com/DaHedan/VD_Toggler/releases/download/v2.2.0-beta/VD_Toggler_2.2.0-beta_x64_set_up.exe)
 * 32 位系统：
-  * 压缩包（解压后直接使用）：[VD_Toggler_2.2.0-alpha.2_x86.zip](https://github.com/DaHedan/VD_Toggler/releases/download/v2.2.0-alpha/VD_Toggler_2.2.0-alpha.2_x86.zip)
-  * 安装包（安装后使用）：[VD_Toggler_2.2.0-alpha.2_x86_set_up.exe](https://github.com/DaHedan/VD_Toggler/releases/download/v2.2.0-alpha/VD_Toggler_2.2.0-alpha.2_x86_set_up.exe)
+  * 压缩包（解压后直接使用）：[VD_Toggler_2.2.0-beta_x86.zip](https://github.com/DaHedan/VD_Toggler/releases/download/v2.2.0-beta/VD_Toggler_2.2.0-beta_x86.zip)
+  * 安装包（安装后使用）：[VD_Toggler_2.2.0-beta_x86_set_up.exe](https://github.com/DaHedan/VD_Toggler/releases/download/v2.2.0-beta/VD_Toggler_2.2.0-beta_x86_set_up.exe)
 * 其他版本：
   * [VD_Toggler v2.1.1](https://github.com/DaHedan/VD_Toggler/releases/tag/v2.1.1)
   * [VD_Toggler v2.0.1](https://github.com/DaHedan/VD_Toggler/releases/tag/v2.0.1)
+  * 测试版本：  
+    * [VD_Toggler v2.2.0-alpha](https://github.com/DaHedan/VD_Toggler/releases/tag/v2.2.0-alpha)
 
 **2. 安装步骤：**
 * 若使用安装包（.exe）：双击运行安装程序，按提示点击。
@@ -103,7 +105,7 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
   * pycaw==20240210（音频控制）
   * comtypes==1.4.11（Windows 组件交互）
 
-## 📌 常见问题（FAQ）
+## 📌 猜你想问（FAQ）
 1. **Q：支持 Windows 7 或更早版本系统吗？**  
   A：不支持，工具仅适配 Windows 10/11 的虚拟桌面 API。
 
