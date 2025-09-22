@@ -51,7 +51,7 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
 ### 配置工具（VDT_cfg）
 用于对工具进行自定义设置，支持以下设置：
 1. 按钮布局调整：
-  * 拖动桌面上的按钮图标至任意位置，保存后生效。
+    * 拖动桌面上的按钮图标至任意位置，保存后生效。
 2. 主界面的功能设置：
 
 <img width="431" height="299" alt="cfg1" src="https://github.com/user-attachments/assets/fab62b60-a553-412c-bec3-3c0979d8a291" /> <img width="431" height="299" alt="cfg2" src="https://github.com/user-attachments/assets/e4678149-1b26-472d-9423-5302007986d8" />
