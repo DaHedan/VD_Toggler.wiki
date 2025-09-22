@@ -32,25 +32,29 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
 
 ## 🖥️ 使用方法
 ### 主程序（VD_Toggler）
-1. 运行主程序后，屏幕会显示两个半透明图标（**<** 和 **>**）：点击 **<** 或 **>** 按钮：切换虚拟桌面（_等效于 Win + Ctrl + ←/→_）。  
-<img width="247" height="106" alt="主按钮1" src="https://github.com/user-attachments/assets/8869dcdb-9cdf-48a5-8744-b45d70779c7b" />
+1. 运行主程序后，屏幕会显示两个半透明图标（**<** 和 **>**）：点击 **<** 或 **>** 按钮：切换虚拟桌面（_等效于 Win + Ctrl + ←/→_）。<img width="62" height="27" alt="主按钮1" src="https://github.com/user-attachments/assets/8869dcdb-9cdf-48a5-8744-b45d70779c7b" />
 
-> 当处于第一个桌面时不会出现 **<** 按钮，当处于最后一个桌面时 **>** 按钮会变成 **+** 按钮
-2. 右击 / 长按 **<** 或 **>** 按钮：展开隐藏功能面板（_点击 **<**/**>** 可收起面板_）：
+> 当处于第一个桌面时不会出现 **<** 按钮，当处于最后一个桌面时 **>** 按钮会变成 **+** 按钮 <img width="62" height="27" alt="主按钮2" src="https://github.com/user-attachments/assets/899c7b9a-9a4f-4697-9fba-fd83342201cd" />
+
+2. 右击 / 长按 **<** 或 **>** 按钮：展开隐藏功能面板（_点击 **<**/**>** 可收起面板_）：  
+  <img width="115" height="214" alt="全部按钮" src="https://github.com/user-attachments/assets/8ec6478e-b45c-4e44-8507-11dc9f5843f9" />
 
 | 选项 | 功能描述 | 等效快捷键 |
 | :--- | :--- | :--- |
 | 退出 | 关闭 VD_Toggler 工具 | - |
-| 隐藏 | 将按钮收起到屏幕左 / 右侧的半圆形悬浮球（点击悬浮球可恢复） | - |
+| 隐藏 | 将按钮收起到屏幕左 / 右侧的半圆形悬浮球（点击悬浮球可恢复） <img width="14" height="28" alt="隐藏1" src="https://github.com/user-attachments/assets/cefb7c31-2da4-405f-8cb3-be258e8945e1" />/ <img width="27" height="28" alt="隐藏2" src="https://github.com/user-attachments/assets/b6b2171d-9f1a-4078-980f-284066fba48b" /> | - |
 | 关闭桌面 | 关闭当前虚拟桌面 | Win + Ctrl + F4 |
 | 添加桌面 | 新建一个虚拟桌面 | Win + Ctrl + D |
 | 查看全部 | 显示所有桌面及应用缩略图 | Win + Tab |
 | 设置 | 打开配置工具（VDT_cfg），对工具进行自定义设置 | - |
+
 ### 配置工具（VDT_cfg）
 用于对工具进行自定义设置，支持以下设置：
 1. 按钮布局调整：
   * 拖动桌面上的按钮图标至任意位置，保存后生效。
 2. 主界面的功能设置：
+
+<img width="431" height="299" alt="cfg1" src="https://github.com/user-attachments/assets/fab62b60-a553-412c-bec3-3c0979d8a291" /> <img width="431" height="299" alt="cfg2" src="https://github.com/user-attachments/assets/e4678149-1b26-472d-9423-5302007986d8" />
 
 | 界面 | 配置项 | 说明 |
 | :--: | :--: | :-- |
