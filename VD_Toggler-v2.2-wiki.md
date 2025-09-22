@@ -32,9 +32,9 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
 
 ## 🖥️ 使用方法
 ### 主程序（VD_Toggler）
-1. 运行主程序后，屏幕会显示两个半透明图标（**<** 和 **>**）：点击 **<** 或 **>** 按钮：切换虚拟桌面（_等效于 Win + Ctrl + ←/→_）。<img width="62" height="27" alt="主按钮1" src="https://github.com/user-attachments/assets/8869dcdb-9cdf-48a5-8744-b45d70779c7b" />
+1. 运行主程序后，屏幕会显示两个半透明图标<img width="62" height="27" alt="主按钮1" src="https://github.com/user-attachments/assets/8869dcdb-9cdf-48a5-8744-b45d70779c7b" />，点击 **<** 或 **>** 按钮：切换虚拟桌面（_等效于 Win + Ctrl + ←/→_）。
 
-> 当处于第一个桌面时不会出现 **<** 按钮，当处于最后一个桌面时 **>** 按钮会变成 **+** 按钮 <img width="62" height="27" alt="主按钮2" src="https://github.com/user-attachments/assets/899c7b9a-9a4f-4697-9fba-fd83342201cd" />
+> 当处于第一个桌面时不会出现 **<** 按钮，当处于最后一个桌面时 **>** 按钮会变成 **+** 按钮。<img width="62" height="27" alt="主按钮2" src="https://github.com/user-attachments/assets/899c7b9a-9a4f-4697-9fba-fd83342201cd" />
 
 2. 右击 / 长按 **<** 或 **>** 按钮：展开隐藏功能面板（_点击 **<**/**>** 可收起面板_）：  
   <img width="115" height="214" alt="全部按钮" src="https://github.com/user-attachments/assets/8ec6478e-b45c-4e44-8507-11dc9f5843f9" />
