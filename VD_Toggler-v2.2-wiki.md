@@ -11,15 +11,16 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
 ## 📦 安装指南 ![支持系统](https://img.shields.io/badge/OS-Windows_10/11-blue??logo=windows)
 **1. 获取安装包：***（v2.2.0版本目前处于测试状态）*  
 * 64 位系统：
-  * 压缩包（解压后直接使用）：[VD_Toggler_2.2.0-beta_x64.zip](https://github.com/DaHedan/VD_Toggler/releases/download/v2.2.0-beta/VD_Toggler_2.2.0-beta_x64.zip)
-  * 安装包（安装后使用）：[VD_Toggler_2.2.0-beta_x64_set_up.exe](https://github.com/DaHedan/VD_Toggler/releases/download/v2.2.0-beta/VD_Toggler_2.2.0-beta_x64_set_up.exe)
+  * 压缩包（解压后直接使用）：[VD_Toggler_2.2.0-rc_x64.zip](https://github.com/DaHedan/VD_Toggler/releases/download/v2.2.0-rc/VD_Toggler_2.2.0-rc_x64.zip)
+  * 安装包（安装后使用）：[VD_Toggler_2.2.0-rc_x64_set_up.exe](https://github.com/DaHedan/VD_Toggler/releases/download/v2.2.0-rc/VD_Toggler_2.2.0-rc_x64_set_up.exe)
 * 32 位系统：
-  * 压缩包（解压后直接使用）：[VD_Toggler_2.2.0-beta_x86.zip](https://github.com/DaHedan/VD_Toggler/releases/download/v2.2.0-beta/VD_Toggler_2.2.0-beta_x86.zip)
-  * 安装包（安装后使用）：[VD_Toggler_2.2.0-beta_x86_set_up.exe](https://github.com/DaHedan/VD_Toggler/releases/download/v2.2.0-beta/VD_Toggler_2.2.0-beta_x86_set_up.exe)
+  * 压缩包（解压后直接使用）：[VD_Toggler_2.2.0-rc_x86.zip](https://github.com/DaHedan/VD_Toggler/releases/download/v2.2.0-rc/VD_Toggler_2.2.0-rc_x86.zip)
+  * 安装包（安装后使用）：[VD_Toggler_2.2.0-rc_x86_set_up.exe](https://github.com/DaHedan/VD_Toggler/releases/download/v2.2.0-rc/VD_Toggler_2.2.0-rc_x86_set_up.exe)
 * 其他版本：
   * [VD_Toggler v2.1.1](https://github.com/DaHedan/VD_Toggler/releases/tag/v2.1.1)
   * [VD_Toggler v2.0.1](https://github.com/DaHedan/VD_Toggler/releases/tag/v2.0.1)
   * 测试版本：  
+    * [VD_Toggler v2.2.0-beta](https://github.com/DaHedan/VD_Toggler/releases/tag/v2.2.0-beta)
     * [VD_Toggler v2.2.0-alpha](https://github.com/DaHedan/VD_Toggler/releases/tag/v2.2.0-alpha)
 
 **2. 安装步骤：**
