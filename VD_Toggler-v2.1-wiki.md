@@ -93,10 +93,9 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
 
 ## 📚 依赖库说明
 项目基于 Python 开发，依赖以下标准库和第三方库：  
-* 标准库：os、sys、tkinter、subprocess、shutil
+* 标准库：os、sys、tkinter、subprocess、shutil、ctypes
 * 第三方库：
   * PyAutoGUI==0.9.54（模拟键盘鼠标操作）
-  * ctypes（系统交互）
   * Pillow==10.1.0（图片处理）
   * pyvda==0.5.0（虚拟桌面管理）
   * pycaw==20240210（音频控制）
