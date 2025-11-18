@@ -40,7 +40,7 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
 * 若使用压缩包（.zip）：解压到不需要管理员权限的任意文件夹，直接运行文件夹中的主程序 **VD_Toggler.exe** 即可。
 
 ## 🖥️ 使用方法
-### 主程序（VD_Toggler）
+### 主程序
 1. 运行主程序后，屏幕会显示两个半透明图标 <img width="16" height="16" alt="L1" src="https://github.com/user-attachments/assets/007ab724-7ac6-469e-8e90-d4c8b9909285" /> <img width="16" height="16" alt="R1" src="https://github.com/user-attachments/assets/987dd230-14f8-4d58-b3bf-6c48e97c1621" /> ，点击 <img width="16" height="16" alt="L1" src="https://github.com/user-attachments/assets/007ab724-7ac6-469e-8e90-d4c8b9909285" /> 或 <img width="16" height="16" alt="R1" src="https://github.com/user-attachments/assets/987dd230-14f8-4d58-b3bf-6c48e97c1621" /> 按钮：切换虚拟桌面（_等效于 Win + Ctrl + ←/→_）。
 
 > 当处于第一个桌面时不会出现 <img width="16" height="16" alt="L1" src="https://github.com/user-attachments/assets/007ab724-7ac6-469e-8e90-d4c8b9909285" /> 按钮，当处于最后一个桌面时 <img width="16" height="16" alt="R1" src="https://github.com/user-attachments/assets/987dd230-14f8-4d58-b3bf-6c48e97c1621" /> 按钮会变成 <img width="16" height="16" alt="RA" src="https://github.com/user-attachments/assets/f7db212e-d30f-4479-ba32-6ced64bd0103" /> 按钮。
@@ -56,7 +56,7 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
 | <img width="128" height="32" alt="H" src="https://github.com/user-attachments/assets/ddccdb60-c705-4f2a-8600-8cfbcf0e8ad8" /> | 将按钮收起到屏幕左侧 / 右侧 / 中央的悬浮球<img width="8" height="16" alt="B2" src="https://github.com/user-attachments/assets/ff487060-29fb-49b4-964a-da9a24c14c08" /> / <img width="8" height="16" alt="B1" src="https://github.com/user-attachments/assets/65ae5b63-e31c-4e6c-9617-a4b54e84d1b3" /> / <img width="16" height="16" alt="B3" src="https://github.com/user-attachments/assets/9b5a6e31-33ce-41fa-ad6a-decc0e8c8101" />（悬浮球可拖动，点击可恢复按钮显示）| - |
 | <img width="128" height="32" alt="C" src="https://github.com/user-attachments/assets/fc065991-c1ae-4d59-b8d8-5de15b783391" /> | 关闭 VD_Toggler 工具 | - |
 
-### 配置工具（VDT_cfg）
+### 配置工具
 用于对工具进行自定义设置，支持以下设置：
 1. 按钮布局调整：
     * 拖动桌面上的按钮图标至任意位置，保存后生效。
@@ -103,7 +103,7 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
   * Button3LeftByModeConverter.cs / Button3TopByModeConverter.cs / Button3WidthConverter.cs: 按按钮 3 模式（贴边/自由）计算 Left/Top/Width。
   * LeftByWidthMultiConverter.cs / TopByHeightMultiConverter.cs: 按屏宽/高与比例计算按钮 4~9 的 Left/Top。
 
-## 📄 配置数据文件 positions.json 说明  
+## 📄 配置文件 positions.json 说明  
 |行数|名称|作用|
 |:--:|:---|:---|
 |1|**Button1LeftRatio**|按钮1的水平位置（中心点相对屏幕宽度的比例）|
