@@ -45,7 +45,7 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
 
 > 当处于第一个桌面时不会出现 <img width="16" height="16" alt="L1" src="https://github.com/user-attachments/assets/007ab724-7ac6-469e-8e90-d4c8b9909285" /> 按钮，当处于最后一个桌面时 <img width="16" height="16" alt="R1" src="https://github.com/user-attachments/assets/987dd230-14f8-4d58-b3bf-6c48e97c1621" /> 按钮会变成 <img width="16" height="16" alt="RA" src="https://github.com/user-attachments/assets/f7db212e-d30f-4479-ba32-6ced64bd0103" /> 按钮。
 
-2. 右击 / 长按 **<** 或 **>** 按钮：展开隐藏功能面板（_此时点击 <img width="16" height="16" alt="L1" src="https://github.com/user-attachments/assets/007ab724-7ac6-469e-8e90-d4c8b9909285" /> / <img width="16" height="16" alt="R1" src="https://github.com/user-attachments/assets/987dd230-14f8-4d58-b3bf-6c48e97c1621" /> 可收起面板_）：  
+2. 右击 / 长按 <img width="16" height="16" alt="L1" src="https://github.com/user-attachments/assets/007ab724-7ac6-469e-8e90-d4c8b9909285" /> 或 <img width="16" height="16" alt="R1" src="https://github.com/user-attachments/assets/987dd230-14f8-4d58-b3bf-6c48e97c1621" /> 按钮：展开隐藏功能面板（_此时点击 <img width="16" height="16" alt="L1" src="https://github.com/user-attachments/assets/007ab724-7ac6-469e-8e90-d4c8b9909285" /> / <img width="16" height="16" alt="R1" src="https://github.com/user-attachments/assets/987dd230-14f8-4d58-b3bf-6c48e97c1621" /> 可收起面板_）：  
 
 | 选项 | 功能描述 | 等效快捷键 |
 | :--- | :--- | :--- |
