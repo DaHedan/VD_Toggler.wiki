@@ -12,18 +12,18 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
 **1. 获取安装包：***（v3.0.0版本目前处于内测状态）*  
 * 64 位系统：
   * 在系统上自行安装 .NET 8.0（下载更清洁的软件包）：
-    * 压缩包（解压后运行 VD_Toggler.exe 直接使用）：[VD_Toggler_3.0_alpha_x64.zip](https://github.com/DaHedan/VD_Toggler/releases/download/v3.0.0-alpha/VD_Toggler_3.0_alpha_x64.zip)
-    * 安装包（运行安装包安装后使用）：[VD_Toggler_3.0_alpha_x64_Setup.exe](https://github.com/DaHedan/VD_Toggler/releases/download/v3.0.0-alpha/VD_Toggler_3.0_alpha_x64_Setup.exe)
+    * 压缩包（解压后运行 VD_Toggler.exe 直接使用）：[VD_Toggler_3.0_beta_x64.zip](https://github.com/DaHedan/VD_Toggler/releases/download/v3.0.0-beta/VD_Toggler_3.0_beta_x64.zip)
+    * 安装包（运行安装包安装后使用）：[VD_Toggler_3.0_beta_x64_Setup.exe](https://github.com/DaHedan/VD_Toggler/releases/download/v3.0.0-beta/VD_Toggler_3.0_beta_x64_Setup.exe)
   * 不在系统上自行安装 .NET 8.0（下载自包含版本的软件包）：
-    * 压缩包（解压后运行 VD_Toggler.exe 直接使用）：[VD_Toggler_3.0_alpha_x64_selfcontained.zip](https://github.com/DaHedan/VD_Toggler/releases/download/v3.0.0-alpha/VD_Toggler_3.0_alpha_x64_selfcontained.zip)
-    * 安装包（运行安装包安装后使用）：[VD_Toggler_3.0_alpha_x64_Setup_selfcontained.exe](https://github.com/DaHedan/VD_Toggler/releases/download/v3.0.0-alpha/VD_Toggler_3.0_alpha_x64_selfcontained_Setup.exe)
+    * 压缩包（解压后运行 VD_Toggler.exe 直接使用）：[VD_Toggler_3.0_beta_x64_selfcontained.zip](https://github.com/DaHedan/VD_Toggler/releases/download/v3.0.0-beta/VD_Toggler_3.0_beta_x64_selfcontained.zip)
+    * 安装包（运行安装包安装后使用）：[VD_Toggler_3.0_beta_x64_Setup_selfcontained.exe](https://github.com/DaHedan/VD_Toggler/releases/download/v3.0.0-beta/VD_Toggler_3.0_beta_x64_selfcontained_Setup.exe)
 * 32 位系统：
   * 在系统上自行安装 .NET 8.0（下载更清洁的软件包）：
-    * 压缩包（解压后运行 VD_Toggler.exe 直接使用）：[VD_Toggler_3.0_alpha_x86.zip](https://github.com/DaHedan/VD_Toggler/releases/download/v3.0.0-alpha/VD_Toggler_3.0_alpha_x86.zip)
-    * 安装包（运行安装包安装后使用）：[VD_Toggler_3.0_alpha_x86_Setup.exe](https://github.com/DaHedan/VD_Toggler/releases/download/v3.0.0-alpha/VD_Toggler_3.0_alpha_x86_Setup.exe)
+    * 压缩包（解压后运行 VD_Toggler.exe 直接使用）：[VD_Toggler_3.0_beta_x86.zip](https://github.com/DaHedan/VD_Toggler/releases/download/v3.0.0-beta/VD_Toggler_3.0_beta_x86.zip)
+    * 安装包（运行安装包安装后使用）：[VD_Toggler_3.0_beta_x86_Setup.exe](https://github.com/DaHedan/VD_Toggler/releases/download/v3.0.0-beta/VD_Toggler_3.0_beta_x86_Setup.exe)
   * 不在系统上自行安装 .NET 8.0（下载自包含版本的软件包）：
-    * 压缩包（解压后运行 VD_Toggler.exe 直接使用）：[VD_Toggler_3.0_alpha_x86_selfcontained.zip](https://github.com/DaHedan/VD_Toggler/releases/download/v3.0.0-alpha/VD_Toggler_3.0_alpha_x86_selfcontained.zip)
-    * 安装包（运行安装包安装后使用）：[VD_Toggler_3.0_alpha_x86_Setup_selfcontained.exe](https://github.com/DaHedan/VD_Toggler/releases/download/v3.0.0-alpha/VD_Toggler_3.0_alpha_x86_selfcontained_Setup.exe)
+    * 压缩包（解压后运行 VD_Toggler.exe 直接使用）：[VD_Toggler_3.0_beta_x86_selfcontained.zip](https://github.com/DaHedan/VD_Toggler/releases/download/v3.0.0-beta/VD_Toggler_3.0_beta_x86_selfcontained.zip)
+    * 安装包（运行安装包安装后使用）：[VD_Toggler_3.0_beta_x86_Setup_selfcontained.exe](https://github.com/DaHedan/VD_Toggler/releases/download/v3.0.0-beta/VD_Toggler_3.0_beta_x86_selfcontained_Setup.exe)
 * 其他版本：
   * [VD_Toggler v2.2.0](https://github.com/DaHedan/VD_Toggler/releases/tag/v2.2.0)
   * [VD_Toggler v2.1.1](https://github.com/DaHedan/VD_Toggler/releases/tag/v2.1.1)
