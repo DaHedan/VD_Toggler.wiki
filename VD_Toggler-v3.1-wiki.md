@@ -62,9 +62,9 @@ VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，�
     * 拖动桌面上的按钮图标至任意位置，保存后生效。
 2. 主界面的功能设置：
 
-<img width="345" height="260" alt="VDT_Cfg1" src="https://github.com/user-attachments/assets/e7c15be6-5b84-4e8f-b639-c86ae6c5e330" />
-<img width="345" height="260" alt="VDT_Cfg2" src="https://github.com/user-attachments/assets/96a5ea8d-cce5-4934-86b5-545256a56fac" />
-<img width="345" height="260" alt="VDT_Cfg3" src="https://github.com/user-attachments/assets/d86dbe7e-b7db-4759-bf9e-0da1e63a41b0" />
+<img width="300" height="225" alt="VDT_Cfg1" src="https://github.com/user-attachments/assets/e7c15be6-5b84-4e8f-b639-c86ae6c5e330" />
+<img width="300" height="225" alt="VDT_Cfg2" src="https://github.com/user-attachments/assets/96a5ea8d-cce5-4934-86b5-545256a56fac" />
+<img width="300" height="225" alt="VDT_Cfg3" src="https://github.com/user-attachments/assets/d86dbe7e-b7db-4759-bf9e-0da1e63a41b0" />
 
 | 界面 | 配置项 | 说明 |
 | :--: | :--: | :-- |
