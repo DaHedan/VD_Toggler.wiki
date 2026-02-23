@@ -1,4 +1,4 @@
-# <img width="64" height="64" alt="VDT" src="https://github.com/user-attachments/assets/65090833-0ba9-41f2-b7b8-3d79ce2b9723" /> VD_Toggler v3.1 wiki ![GitHub 版本](https://img.shields.io/badge/release-v3.1.0_alpha-orange??logo=release) ![许可证](https://img.shields.io/github/license/DaHedan/VD_Toggler) ![C#](https://img.shields.io/badge/language-C%23-512BD4)   
+# <img width="64" height="64" alt="VDT" src="https://github.com/user-attachments/assets/65090833-0ba9-41f2-b7b8-3d79ce2b9723" /> VD_Toggler v3.1 wiki ![GitHub 版本](https://img.shields.io/badge/release-v3.1.1-blue??logo=release) ![许可证](https://img.shields.io/github/license/DaHedan/VD_Toggler) ![C#](https://img.shields.io/badge/language-C%23-512BD4)   
 VD_Toggler 是一款为触屏设备设计的 Windows 虚拟桌面 UI 工具，支持 Windows 10/11 系统。它是基于 Windows 虚拟桌面制作的 UI 包装。无需依赖键盘，通过触屏或鼠标操作即可轻松使用虚拟桌面（如切换、添加、关闭桌面等），提升触屏设备上的多桌面操作效率。
 
 此工具采用 C#（WPF .NET 8.0） 编写，使用 WPF 框架（.NET 8.0），安装包使用 Inno Setup 打包。本项目采用 MIT 许可证，详情参见 [LICENSE 文件](https://github.com/DaHedan/VD_Toggler/blob/main/LICENSE)。
